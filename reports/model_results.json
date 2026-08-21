@@ -1,0 +1,66 @@
+{
+  "best_model": "Random Forest",
+  "selection_criterion": "Highest cross-validated ROC-AUC (F1 tiebreaker)",
+  "models": {
+    "Logistic Regression": {
+      "cv_accuracy_mean": 0.73875,
+      "cv_accuracy_std": 0.06217415057722943,
+      "cv_precision_mean": 0.8593373907423543,
+      "cv_recall_mean": 0.7482142857142857,
+      "cv_f1_mean": 0.7991768639954856,
+      "cv_f1_std": 0.05123540921993962,
+      "cv_roc_auc_mean": 0.7873511904761904,
+      "cv_roc_auc_std": 0.06697724329000664,
+      "test_accuracy": 0.665,
+      "test_precision": 0.8230088495575221,
+      "test_recall": 0.6642857142857143,
+      "test_f1": 0.7351778656126482,
+      "test_roc_auc": 0.756547619047619
+    },
+    "Decision Tree": {
+      "cv_accuracy_mean": 0.6312500000000001,
+      "cv_accuracy_std": 0.02592055169165964,
+      "cv_precision_mean": 0.8182443768390242,
+      "cv_recall_mean": 0.6178571428571429,
+      "cv_f1_mean": 0.7001059612104904,
+      "cv_f1_std": 0.02602459346908807,
+      "cv_roc_auc_mean": 0.7168712797619048,
+      "cv_roc_auc_std": 0.05883543315647618,
+      "test_accuracy": 0.655,
+      "test_precision": 0.8141592920353983,
+      "test_recall": 0.6571428571428571,
+      "test_f1": 0.7272727272727273,
+      "test_roc_auc": 0.700654761904762
+    },
+    "Random Forest": {
+      "cv_accuracy_mean": 0.72,
+      "cv_accuracy_std": 0.05382262535402746,
+      "cv_precision_mean": 0.8531143773527061,
+      "cv_recall_mean": 0.725,
+      "cv_f1_mean": 0.7825905485435515,
+      "cv_f1_std": 0.04706684703999947,
+      "cv_roc_auc_mean": 0.7905505952380952,
+      "cv_roc_auc_std": 0.0687551936427252,
+      "test_accuracy": 0.685,
+      "test_precision": 0.8532110091743119,
+      "test_recall": 0.6642857142857143,
+      "test_f1": 0.7469879518072289,
+      "test_roc_auc": 0.791904761904762
+    },
+    "Gradient Boosting": {
+      "cv_accuracy_mean": 0.7687499999999999,
+      "cv_accuracy_std": 0.041457809879442496,
+      "cv_precision_mean": 0.8013564800822625,
+      "cv_recall_mean": 0.8910714285714285,
+      "cv_f1_mean": 0.8435700135802385,
+      "cv_f1_std": 0.02855702835139892,
+      "cv_roc_auc_mean": 0.7884672619047619,
+      "cv_roc_auc_std": 0.059145514791885685,
+      "test_accuracy": 0.76,
+      "test_precision": 0.8108108108108109,
+      "test_recall": 0.8571428571428571,
+      "test_f1": 0.8333333333333334,
+      "test_roc_auc": 0.7723809523809523
+    }
+  }
+}
