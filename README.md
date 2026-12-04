@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/banner.svg" alt="CreditGuard ML" width="100%"/>
+</p>
+
 # CreditGuard ML
 
 ### Educational Credit Risk Classification with Explainable Machine Learning
